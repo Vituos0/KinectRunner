@@ -159,7 +159,7 @@ public class GameSessionManager : MonoBehaviour
         for (int i = 0; i < playerControllers.Length; i++)
         {
             playerControllers[i].enabled = true;
-            playerControllers[i].moveForwardSpeed = 10f;
+            playerControllers[i].moveForwardSpeed = 20f;
             if (playerAnimator[i] != null)
                 playerAnimator[i].SetBool("gameStart", true);
         }
